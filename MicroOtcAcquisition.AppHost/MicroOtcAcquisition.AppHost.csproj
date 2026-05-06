@@ -1,0 +1,35 @@
+<Project Sdk="Aspire.AppHost.Sdk/13.2.2">
+
+  <ItemGroup>
+    <ProjectReference Include="..\src\Services\Account\MicroOtcAcquisition.Account.Api\MicroOtcAcquisition.Account.Api.csproj" />
+    <ProjectReference Include="..\src\Services\Auth\MicroOtcAcquisition.Auth.Api\MicroOtcAcquisition.Auth.Api.csproj" />
+    <ProjectReference Include="..\src\Services\Callback\MicroOtcAcquisition.Callback.Api\MicroOtcAcquisition.Callback.Api.csproj" />
+    <ProjectReference Include="..\src\Services\Channel\MicroOtcAcquisition.Channel.Api\MicroOtcAcquisition.Channel.Api.csproj" />
+    <ProjectReference Include="..\src\Services\Customer\MicroOtcAcquisition.Customer.Api\MicroOtcAcquisition.Customer.Api.csproj" />
+    <ProjectReference Include="..\src\Services\Gateway\MicroOtcAcquisition.Gateway.Api\MicroOtcAcquisition.Gateway.Api.csproj" />
+    <ProjectReference Include="..\src\Services\Ledger\MicroOtcAcquisition.Ledger.Api\MicroOtcAcquisition.Ledger.Api.csproj" />
+    <ProjectReference Include="..\src\Services\Merchant\MicroOtcAcquisition.Merchant.Api\MicroOtcAcquisition.Merchant.Api.csproj" />
+    <ProjectReference Include="..\src\Services\Notification\MicroOtcAcquisition.Notification.Api\MicroOtcAcquisition.Notification.Api.csproj" />
+    <ProjectReference Include="..\src\Services\Onboarding\MicroOtcAcquisition.Onboarding.Api\MicroOtcAcquisition.Onboarding.Api.csproj" />
+    <ProjectReference Include="..\src\Services\Payment\MicroOtcAcquisition.Payment.Api\MicroOtcAcquisition.Payment.Api.csproj" />
+    <ProjectReference Include="..\src\Services\Pricing\MicroOtcAcquisition.Pricing.Api\MicroOtcAcquisition.Pricing.Api.csproj" />
+    <ProjectReference Include="..\src\Services\Routing\MicroOtcAcquisition.Routing.Api\MicroOtcAcquisition.Routing.Api.csproj" />
+    <ProjectReference Include="..\src\Services\Settlement\MicroOtcAcquisition.Settlement.Api\MicroOtcAcquisition.Settlement.Api.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.NodeJs" Version="9.5.2" />
+    <PackageReference Include="Aspire.Hosting.PostgreSQL" Version="13.2.4" />
+    <PackageReference Include="Aspire.Hosting.RabbitMQ" Version="13.2.4" />
+    <PackageReference Include="Aspire.Hosting.Redis" Version="13.2.4" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>08268c1e-e391-425f-ae4f-e9004bda1b03</UserSecretsId>
+  </PropertyGroup>
+
+</Project>

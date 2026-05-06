@@ -1,0 +1,6 @@
+@MicroOtcAcquisition.Onboarding.Api_HostAddress = http://localhost:5058
+
+GET {{MicroOtcAcquisition.Onboarding.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
